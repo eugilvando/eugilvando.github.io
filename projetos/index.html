@@ -56,7 +56,7 @@ button.chip{cursor:pointer;min-height:48px;border-radius:24px;border-color:trans
 .site ul.lista{list-style:none;margin:0;padding:0;display:grid;gap:12px;font-size:18px;line-height:1.4}ul.lista li{padding-left:26px;position:relative}ul.lista li::before{content:"";position:absolute;left:0;top:.38em;width:11px;height:11px;border-radius:50%;background:currentColor}
 .par>*{flex:1 1 var(--fb,400px);min-width:0}
 .topo-barra .abre-menu{background:none}@media (max-width:760px){.bts>a{flex:1 1 100%!important;box-sizing:border-box;justify-content:center!important}.um article:nth-child(n+2){display:none!important}}.site h3{text-wrap:balance}.site .ctt{display:inline-flex;align-items:center;min-height:48px;box-sizing:border-box;gap:14px;padding:0 20px 0 18px;border-radius:24px;color:var(--on-surface);font:600 16px/1 Manrope,sans-serif;text-decoration:none;white-space:nowrap}.site .ctt:hover{color:var(--link)}.sinal{position:relative;flex:none;width:9px;height:9px;border-radius:50%;background:#1fc95b}.sinal::after{content:"";position:absolute;inset:0;border-radius:50%;background:#1fc95b;opacity:0;animation:sinal 2.4s ease-out infinite}@keyframes sinal{0%{opacity:.5;transform:none}70%,100%{opacity:0;transform:scale(3.6)}}.site .ctt[aria-current]{background:var(--primary-strong);color:var(--on-primary)}
-.grade[data-f=produto] article:not([data-c=produto]){display:none!important}.grade[data-f=web] article:not([data-c=web]){display:none!important}.grade[data-f=marca] article:not([data-c=marca]){display:none!important}
+
 </style>
 <link rel="stylesheet" href="../assets/base.css">
 <style>@media (min-height:0px){.pilha{position:sticky;top:calc(88px + var(--n)*18px)}}@media (prefers-reduced-motion:reduce){.pilha{position:relative}}.site .doca{top:auto!important}</style>
@@ -77,8 +77,7 @@ button.chip{cursor:pointer;min-height:48px;border-radius:24px;border-color:trans
 <div class="folha-card" role="dialog" aria-modal="true" aria-label="Menu"><div class="folha-topo"><img src="../assets/img/logo-preto.svg" alt="Gilvando Souza" class="logo-topo"><button type="button" class="fecha-menu" aria-label="Fechar menu"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
 <nav aria-label="Menu"><a href="../">Início</a><a href="../projetos/" aria-current="page">Projetos</a><a href="../sobre/">Sobre</a><a href="../contato/">Contato</a></nav></div></div>
 
-<main id="conteudo" tabindex="-1" style="padding: 0 var(--px, max(clamp(20px, 5.6vw, 80px), calc(50% - 720px))) 0"><div role="group" aria-label="Filtrar projetos" style="display: flex; flex-wrap: wrap; gap: 10px; margin: 44px 0 28px"><button type="button" class="chip" aria-pressed="true">Todos</button><button type="button" class="chip" aria-pressed="false">Produto digital</button><button type="button" class="chip" aria-pressed="false">Web Design</button><button type="button" class="chip" aria-pressed="false">Identidade visual</button></div>
-<div class="grade" data-f="todos" style="display: flex; flex-wrap: wrap; gap: var(--gap, 20px)"><article data-c="produto" aria-labelledby="mt" style="position: relative; overflow: hidden; box-sizing: border-box; flex: 1 1 100%; min-width: 0; border-radius: 36px; background: var(--card-coral); color: var(--card-coral-ink); display: flex; flex-wrap: wrap; gap: 0">
+<main id="conteudo" tabindex="-1" style="padding: 0 var(--px, max(clamp(20px, 5.6vw, 80px), calc(50% - 720px))) 0"><div class="grade" style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: var(--gap, 20px)"><article data-c="produto" aria-labelledby="mt" style="position: relative; overflow: hidden; box-sizing: border-box; flex: 1 1 100%; min-width: 0; border-radius: 36px; background: var(--card-coral); color: var(--card-coral-ink); display: flex; flex-wrap: wrap; gap: 0">
 <div style="flex: 1 1 var(--fb, 340px); box-sizing: border-box; padding: var(--cp, 48px); min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 32px"><h3 id="mt" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-stretch: 80%; font-optical-sizing: none; font-variation-settings: 'opsz' 96, 'wdth' 80; font-size: clamp(60px, 7.4vw, 106px); font-weight: 800; line-height: 0.88; letter-spacing: -0.015em">Music<br>Time</h3>
 <div><p style="margin: 0; max-width: 400px; font-size: 20px; font-weight: 500; line-height: 1.45">Um player para quem tem uma coleção de música. Desenhei do zero e tirei do papel com IA, para redescobrir a minha.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px"><a href="../projetos/music-time/" class="todo" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 700; text-decoration: none; box-sizing: border-box; background: var(--ink); color: var(--paper); font-size: 17px">Ver projeto</a><a href="https://github.com/eugilvando/Music-Time-Player" class="por-cima" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 700; text-decoration: none; box-sizing: border-box; border: 2px solid currentColor; color: inherit; font-size: 17px">Ver no GitHub</a></div></div></div>
@@ -100,12 +99,8 @@ button.chip{cursor:pointer;min-height:48px;border-radius:24px;border-color:trans
 <div><p style="margin: 0; max-width: 400px; font-size: 20px; font-weight: 500; line-height: 1.45">O redesenho de um gerenciador de fontes, com foco em interface e usabilidade.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px"><a href="../projetos/font-time/" class="todo" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 700; text-decoration: none; box-sizing: border-box; background: var(--ink); color: var(--paper); font-size: 17px">Ver projeto</a><a href="https://github.com/eugilvando/font-time" class="por-cima" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 700; text-decoration: none; box-sizing: border-box; border: 2px solid currentColor; color: inherit; font-size: 17px">Ver no GitHub</a></div></div></div>
 <div class="capa" style="flex: 1.9 1 var(--fb, 520px); min-height: var(--pi, 496px); margin: var(--mc, 12px)"><img loading="lazy" decoding="async" src="../assets/img/capa-font-time.webp" alt="Tela do Font Time sobre dois cartões com letras" style="aspect-ratio: auto 1500 / 938; background: color-mix(in srgb, var(--card-verde) 22%, #fff)"></div></article>
-<article data-c="web" style="position: relative; overflow: hidden; box-sizing: border-box; flex: 1 1 480px; min-width: 0; min-height: var(--mh, 520px); padding: var(--cp, 36px); border-radius: 36px; background: var(--card-ameixa); color: var(--card-ameixa-ink); display: flex; flex-direction: column; gap: 28px">
-<div><h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-stretch: 80%; font-optical-sizing: none; font-variation-settings: 'opsz' 96, 'wdth' 80; font-size: var(--h3, 36px); font-weight: 800; line-height: 1.03; letter-spacing: 0em"><a href="../projetos/gdf-2025/" class="todo" style="color: inherit; text-decoration: none">GoDigital Festival 2025</a></h3><p style="margin: 10px 0 0; max-width: 460px; font-size: 18px; line-height: 1.45">O redesenho de um site de evento: do visual corporativo à cara de festival.</p><p style="margin: 10px 0 0; font-size: 16px; font-weight: 700">Web Design, UX/UI</p></div>
-<div class="capa" style="height: var(--pi, 368px); margin: auto calc(12px - var(--cp, 36px)) calc(12px - var(--cp, 36px))"><img loading="lazy" decoding="async" src="../assets/img/capa-godigital.webp" alt="Páginas do site do GoDigital Festival 2025" style="aspect-ratio: auto 1200 / 800; background: color-mix(in srgb, var(--card-ameixa) 20%, #fff)"></div></article>
-<article data-c="marca" style="position: relative; overflow: hidden; box-sizing: border-box; flex: 1 1 480px; min-width: 0; min-height: var(--mh, 520px); padding: var(--cp, 36px); border-radius: 36px; background: var(--card-violeta); color: var(--card-violeta-ink); display: flex; flex-direction: column; gap: 28px">
-<div><h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-stretch: 80%; font-optical-sizing: none; font-variation-settings: 'opsz' 96, 'wdth' 80; font-size: var(--h3, 36px); font-weight: 800; line-height: 1.03; letter-spacing: 0em"><a href="../projetos/reparcell/" class="todo" style="color: inherit; text-decoration: none">Reparcell</a></h3><p style="margin: 10px 0 0; max-width: 460px; font-size: 18px; line-height: 1.45">Uma marca criada do zero para um negócio crescer no digital.</p><p style="margin: 10px 0 0; font-size: 16px; font-weight: 700">Identidade visual, Direção de arte</p></div>
-<div class="capa" style="height: var(--pi, 368px); margin: auto calc(12px - var(--cp, 36px)) calc(12px - var(--cp, 36px))"><img loading="lazy" decoding="async" src="../assets/img/capa-reparcell.webp" alt="Logotipo da Reparcell sobre fundo violeta claro" style="aspect-ratio: auto 1500 / 1125; background: color-mix(in srgb, var(--card-violeta) 20%, #fff)"></div></article>
+
+
 <article data-c="produto" style="position: relative; overflow: hidden; box-sizing: border-box; flex: 1 1 100%; min-width: 0; min-height: var(--mh, 0px); padding: var(--cp, 36px); border-radius: 36px; background: var(--card-noite); color: var(--card-noite-ink); display: flex; flex-direction: column; gap: 28px">
 <div style="position: relative"><h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-stretch: 80%; font-optical-sizing: none; font-variation-settings: 'opsz' 96, 'wdth' 80; font-size: var(--h3, 36px); font-weight: 800; line-height: 1.03; letter-spacing: 0em">MyStand</h3><p style="margin: 10px 0 0; max-width: 460px; font-size: 18px; line-height: 1.45">Evoluindo a experiência de um SaaS para stands de veículos.</p><p style="margin: 10px 0 0; font-size: 16px; font-weight: 700">Product Design, UX/UI, SaaS</p><p style="margin: 14px 0 0; font-size: 15px; opacity: .85">Case em preparação</p></div>
 </article>
@@ -129,8 +124,7 @@ button.chip{cursor:pointer;min-height:48px;border-radius:24px;border-color:trans
 <div class="folha-card" role="dialog" aria-modal="true" aria-label="Menu"><div class="folha-topo"><img src="{{logo}}" alt="Gilvando Souza" class="logo-topo"><button type="button" class="fecha-menu" aria-label="{{t.aFechar}}" onClick="{{menu.fecha}}"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
 <nav aria-label="Menu"><a href="../" onClick="{{menu.fecha}}">{{t.inicio}}</a><a href="../projetos/" aria-current="page" onClick="{{menu.fecha}}">{{t.projetos}}</a><a href="../sobre/" onClick="{{menu.fecha}}">{{t.sobre}}</a><a href="../contato/" onClick="{{menu.fecha}}">{{t.contato}}</a></nav></div></div>
 
-<main id="conteudo" tabindex="-1" style="padding: 0 var(--px, max(clamp(20px, 5.6vw, 80px), calc(50% - 720px))) 0"><div role="group" aria-label="{{t.aFil}}" style="display: flex; flex-wrap: wrap; gap: 10px; margin: 44px 0 28px"><sc-for list="{{filtros}}" as="f"><button type="button" class="chip" aria-pressed="{{f.on}}" onClick="{{f.go}}">{{f.nome}}</button></sc-for></div>
-<div class="grade" data-f="{{filtro}}" style="display: flex; flex-wrap: wrap; gap: var(--gap, 20px)"><article data-c="produto" aria-labelledby="mt" style="position: relative; overflow: hidden; box-sizing: border-box; flex: 1 1 100%; min-width: 0; border-radius: 36px; background: var(--card-coral); color: var(--card-coral-ink); display: flex; flex-wrap: wrap; gap: 0">
+<main id="conteudo" tabindex="-1" style="padding: 0 var(--px, max(clamp(20px, 5.6vw, 80px), calc(50% - 720px))) 0"><div class="grade" style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: var(--gap, 20px)"><article data-c="produto" aria-labelledby="mt" style="position: relative; overflow: hidden; box-sizing: border-box; flex: 1 1 100%; min-width: 0; border-radius: 36px; background: var(--card-coral); color: var(--card-coral-ink); display: flex; flex-wrap: wrap; gap: 0">
 <div style="flex: 1 1 var(--fb, 340px); box-sizing: border-box; padding: var(--cp, 48px); min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 32px"><h3 id="mt" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-stretch: 80%; font-optical-sizing: none; font-variation-settings: 'opsz' 96, 'wdth' 80; font-size: clamp(60px, 7.4vw, 106px); font-weight: 800; line-height: 0.88; letter-spacing: -0.015em">Music<br>Time</h3>
 <div><p style="margin: 0; max-width: 400px; font-size: 20px; font-weight: 500; line-height: 1.45">{{t.mt}}</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px"><a href="../projetos/music-time/" class="todo" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 700; text-decoration: none; box-sizing: border-box; background: var(--ink); color: var(--paper); font-size: 17px">{{t.verproj}}</a><a href="https://github.com/eugilvando/Music-Time-Player" class="por-cima" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 700; text-decoration: none; box-sizing: border-box; border: 2px solid currentColor; color: inherit; font-size: 17px">{{t.vergit}}</a></div></div></div>
@@ -152,12 +146,8 @@ button.chip{cursor:pointer;min-height:48px;border-radius:24px;border-color:trans
 <div><p style="margin: 0; max-width: 400px; font-size: 20px; font-weight: 500; line-height: 1.45">{{t.ft}}</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px"><a href="../projetos/font-time/" class="todo" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 700; text-decoration: none; box-sizing: border-box; background: var(--ink); color: var(--paper); font-size: 17px">{{t.verproj}}</a><a href="https://github.com/eugilvando/font-time" class="por-cima" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 700; text-decoration: none; box-sizing: border-box; border: 2px solid currentColor; color: inherit; font-size: 17px">{{t.vergit}}</a></div></div></div>
 <div class="capa" style="flex: 1.9 1 var(--fb, 520px); min-height: var(--pi, 496px); margin: var(--mc, 12px)"><img loading="lazy" decoding="async" src="../assets/img/capa-font-time.webp" alt="{{t.altFt}}" style="aspect-ratio: auto 1500 / 938; background: color-mix(in srgb, var(--card-verde) 22%, #fff)"></div></article>
-<article data-c="web" style="position: relative; overflow: hidden; box-sizing: border-box; flex: 1 1 480px; min-width: 0; min-height: var(--mh, 520px); padding: var(--cp, 36px); border-radius: 36px; background: var(--card-ameixa); color: var(--card-ameixa-ink); display: flex; flex-direction: column; gap: 28px">
-<div><h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-stretch: 80%; font-optical-sizing: none; font-variation-settings: 'opsz' 96, 'wdth' 80; font-size: var(--h3, 36px); font-weight: 800; line-height: 1.03; letter-spacing: 0em"><a href="../projetos/gdf-2025/" class="todo" style="color: inherit; text-decoration: none">GoDigital Festival 2025</a></h3><p style="margin: 10px 0 0; max-width: 460px; font-size: 18px; line-height: 1.45">{{t.gdf}}</p><p style="margin: 10px 0 0; font-size: 16px; font-weight: 700">Web Design, UX/UI</p></div>
-<div class="capa" style="height: var(--pi, 368px); margin: auto calc(12px - var(--cp, 36px)) calc(12px - var(--cp, 36px))"><img loading="lazy" decoding="async" src="../assets/img/capa-godigital.webp" alt="{{t.aGDF}}" style="aspect-ratio: auto 1200 / 800; background: color-mix(in srgb, var(--card-ameixa) 20%, #fff)"></div></article>
-<article data-c="marca" style="position: relative; overflow: hidden; box-sizing: border-box; flex: 1 1 480px; min-width: 0; min-height: var(--mh, 520px); padding: var(--cp, 36px); border-radius: 36px; background: var(--card-violeta); color: var(--card-violeta-ink); display: flex; flex-direction: column; gap: 28px">
-<div><h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-stretch: 80%; font-optical-sizing: none; font-variation-settings: 'opsz' 96, 'wdth' 80; font-size: var(--h3, 36px); font-weight: 800; line-height: 1.03; letter-spacing: 0em"><a href="../projetos/reparcell/" class="todo" style="color: inherit; text-decoration: none">Reparcell</a></h3><p style="margin: 10px 0 0; max-width: 460px; font-size: 18px; line-height: 1.45">{{t.reparcell}}</p><p style="margin: 10px 0 0; font-size: 16px; font-weight: 700">{{t.reparcellg}}</p></div>
-<div class="capa" style="height: var(--pi, 368px); margin: auto calc(12px - var(--cp, 36px)) calc(12px - var(--cp, 36px))"><img loading="lazy" decoding="async" src="../assets/img/capa-reparcell.webp" alt="{{t.aRep}}" style="aspect-ratio: auto 1500 / 1125; background: color-mix(in srgb, var(--card-violeta) 20%, #fff)"></div></article>
+
+
 <article data-c="produto" style="position: relative; overflow: hidden; box-sizing: border-box; flex: 1 1 100%; min-width: 0; min-height: var(--mh, 0px); padding: var(--cp, 36px); border-radius: 36px; background: var(--card-noite); color: var(--card-noite-ink); display: flex; flex-direction: column; gap: 28px">
 <div style="position: relative"><h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-stretch: 80%; font-optical-sizing: none; font-variation-settings: 'opsz' 96, 'wdth' 80; font-size: var(--h3, 36px); font-weight: 800; line-height: 1.03; letter-spacing: 0em">MyStand</h3><p style="margin: 10px 0 0; max-width: 460px; font-size: 18px; line-height: 1.45">{{t.mystand}}</p><p style="margin: 10px 0 0; font-size: 16px; font-weight: 700">Product Design, UX/UI, SaaS</p><p style="margin: 14px 0 0; font-size: 15px; opacity: .85">{{t.prep}}</p></div>
 </article>
@@ -196,9 +186,6 @@ const TEXTOS = {
     sistemag: "Product Design, Design modular",
     atendaki: "O automático e o humano na mesma conversa, no computador e no celular.",
     aAt: "Caixa de entrada do AtendAKI no computador e uma conversa com o assistente no celular",
-    gdf: "O redesenho de um site de evento: do visual corporativo à cara de festival.",
-    reparcell: "Uma marca criada do zero para um negócio crescer no digital.",
-    reparcellg: "Identidade visual, Direção de arte",
     conv: "Vamos conversar sobre boas experiências digitais?",
     convt: "Estou sempre aberto a conhecer pessoas, trocar ideias e falar sobre oportunidades em Product Design, IA e produtos SaaS.",
     email: "Entrar em contato",
@@ -213,19 +200,12 @@ const TEXTOS = {
     aEscuro: "Mudar para o tema escuro",
     aClaro: "Mudar para o tema claro",
     aMT: "Tela inicial do Music Time, com a música tocando, a fila e as escolhas rápidas",
-    aGDF: "Páginas do site do GoDigital Festival 2025",
-    aRep: "Logotipo da Reparcell sobre fundo violeta claro",
     fale: "Fale comigo",
     myT: "O redesenho completo do app de uma plataforma de gestão automotiva, do design à publicação.",
     altM: "Logo do MyStand sobre duas telas do novo app",
     pTit: "Projetos",
     pLead: "Cada projeto começa com um problema a resolver. Aqui conto um pouco do processo, das decisões e do meu papel em cada um.",
-    aFil: "Filtrar projetos",
     prep: "Case em preparação",
-    fl_todos: "Todos",
-    fl_produto: "Produto digital",
-    fl_web: "Web Design",
-    fl_marca: "Identidade visual"
   },
   en: {
     ft: "The redesign of a font manager, focused on interface and usability.",
@@ -251,9 +231,6 @@ const TEXTOS = {
     sistemag: "Product Design, Modular design",
     atendaki: "Automated and human service in the same conversation, on desktop and mobile.",
     aAt: "AtendAKI inbox on desktop and a conversation with the assistant on mobile",
-    gdf: "The redesign of an event website: from a corporate look to a festival feel.",
-    reparcell: "A brand created from scratch to help a business grow online.",
-    reparcellg: "Visual identity, Art direction",
     conv: "Shall we talk about good digital experiences?",
     convt: "I'm always open to meeting people, sharing ideas, and talking about opportunities in Product Design, AI, and SaaS products.",
     email: "Get in touch",
@@ -268,19 +245,12 @@ const TEXTOS = {
     aEscuro: "Switch to dark theme",
     aClaro: "Switch to light theme",
     aMT: "Music Time home screen, with the current song, the queue, and quick picks",
-    aGDF: "Pages from the GoDigital Festival 2025 website",
-    aRep: "Reparcell logo on a light violet background",
     fale: "Let’s talk",
     myT: "The full redesign of an automotive management platform’s app, from design to release.",
     altM: "MyStand logo above two screens of the new app",
     pTit: "Projects",
     pLead: "Every project starts with a problem to solve. Here I share some of the process, the decisions, and my role in each one.",
-    aFil: "Filter projects",
     prep: "Case in progress",
-    fl_todos: "All",
-    fl_produto: "Digital product",
-    fl_web: "Web Design",
-    fl_marca: "Visual identity"
   }
 };
 class Component extends DCLogic {
@@ -320,8 +290,6 @@ class Component extends DCLogic {
       pula: s.pop === true ? 'sim' : 'nao',
       tema: { nome: escuro ? t.aClaro : t.aEscuro, go: () => this.setState({ tema: escuro ? 'Claro' : 'Escuro' }), icone: escuro ? 'M12 7.8a4.2 4.2 0 1 0 0 8.4a4.2 4.2 0 0 0 0-8.4zM12 2.8v1.8M12 19.4v1.8M2.8 12h1.8M19.4 12h1.8M5.5 5.5l1.3 1.3M17.2 17.2l1.3 1.3M18.5 5.5l-1.3 1.3M6.8 17.2l-1.3 1.3' : 'M20 14.2A8.3 8.3 0 1 1 9.8 4a6.6 6.6 0 0 0 10.2 10.2z' },
       pop: { on: pop, go: () => this.setState({ pop: !pop }), bola: pop ? 'translate(var(--vai-x), var(--vai-y))' : 'none', trilho: pop ? 'linear-gradient(var(--giro), #ff5b4a 0 25%, #f2c14e 25% 50%, #b7e07a 50% 75%, #ffb3d1 75%)' : 'var(--control-border)' },
-filtro: s.filtro ?? 'todos',
-      filtros: [['todos', t.fl_todos], ['produto', t.fl_produto], ['web', t.fl_web], ['marca', t.fl_marca]].map(([id, nome]) => ({ nome, on: (s.filtro ?? 'todos') === id, go: () => this.setState({ filtro: id }) }))
     };
   }
 }
